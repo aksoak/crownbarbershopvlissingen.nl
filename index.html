@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Crown Barbershop Vlissingen - moderne kapsels, fades en baardverzorging." />
+    <title>Crown Barbershop Vlissingen</title>
+    <link rel="preload" href="barber-hero.jpeg" as="image" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav container" aria-label="Hoofdnavigatie">
+        <a class="brand" href="#">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="crown-logo.png" alt="" />
+          </span>
+          <span>Crown <small>Barbershop</small></span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <div class="nav-links" id="nav-links">
+          <a href="#diensten">Diensten</a>
+          <a href="#looks">Waarom Crown</a>
+          <a href="#reviews">Reviews</a>
+          <a class="nav-button" href="#afspraak">Boek nu</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content container">
+          <p class="eyebrow">Vlissingen</p>
+          <h1>Sharp cuts.<br /><span>Crown style.</span></h1>
+          <p class="hero-text">Vakmanschap, aandacht en een frisse look. Reserveer jouw stoel in een paar stappen.</p>
+          <a class="primary-button" href="#afspraak">Afspraak maken</a>
+        </div>
+      </section>
+
+      <section class="section container" id="diensten">
+        <div class="section-heading">
+          <p class="eyebrow">Onze behandelingen</p>
+          <h2>Voor elke stijl een scherpe finish.</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-number">01</span>
+            <h3>Knippen</h3>
+            <p>Van een klassieke cut tot een moderne fade.</p>
+            <strong>€20</strong>
+          </article>
+          <article class="service-card featured">
+            <span class="service-number">02</span>
+            <h3>Knippen + baard</h3>
+            <p>De complete behandeling voor een verzorgde look.</p>
+            <strong>€30</strong>
+          </article>
+          <article class="service-card">
+            <span class="service-number">03</span>
+            <h3>Kinderen vanaf 12 jaar</h3>
+            <p>Een frisse knipbeurt speciaal voor jongere klanten.</p>
+            <strong>€15</strong>
+          </article>
+          <article class="service-card">
+            <span class="service-number">04</span>
+            <h3>Dubbele afspraak</h3>
+            <p>Twee klanten tegelijk voor een scherpe behandeling.</p>
+            <strong>€35</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="looks" id="looks">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">De Crown-ervaring</p>
+            <h2>Meer dan alleen een knipbeurt.</h2>
+            <p class="looks-intro">Neem plaats, ontspan en loop met een frisse uitstraling weer naar buiten.</p>
+          </div>
+          <div class="experience-grid">
+            <article class="experience-card">
+              <div class="experience-marker">
+                <span class="experience-number">01</span>
+                <img src="crown-logo.png" alt="" aria-hidden="true" />
+              </div>
+              <h3>Aandacht voor detail</h3>
+              <p>We luisteren naar jouw wensen en werken je look zorgvuldig af.</p>
+            </article>
+            <article class="experience-card">
+              <div class="experience-marker">
+                <span class="experience-number">02</span>
+                <img src="crown-logo.png" alt="" aria-hidden="true" />
+              </div>
+              <h3>Jouw stijl, jouw keuze</h3>
+              <p>Kies de behandeling en kapper die bij jou passen.</p>
+            </article>
+            <article class="experience-card">
+              <div class="experience-marker">
+                <span class="experience-number">03</span>
+                <img src="crown-logo.png" alt="" aria-hidden="true" />
+              </div>
+              <h3>Boek wanneer het jou past</h3>
+              <p>Bekijk beschikbare tijden en plan eenvoudig online je afspraak.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section booking-section" id="afspraak">
+        <div class="booking-copy">
+          <p class="eyebrow">Online reserveren</p>
+          <h2>Plan jouw afspraak.</h2>
+          <p>Plan tot één maand vooruit. Een tijdstip dat bij jouw kapper al is geboekt, is niet meer beschikbaar.</p>
+          <div class="booking-note">Open voor alle klanten<br /><strong>Maandag - zaterdag</strong></div>
+        </div>
+
+        <form class="booking-form" id="booking-form">
+          <div class="form-row">
+            <label for="name">Naam</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">E-mailadres</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="form-row">
+            <label for="service">Behandeling</label>
+            <select id="service" name="service" required>
+              <option value="">Kies een behandeling</option>
+              <option value="Knippen">Knippen - €20</option>
+              <option value="Knippen + baard">Knippen + baard - €30</option>
+              <option value="Kinderen vanaf 12 jaar">Kinderen vanaf 12 jaar - €15</option>
+              <option value="Dubbele afspraak">Dubbele afspraak - €35</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="barber">Kapper</label>
+            <select id="barber" name="barber" required>
+              <option value="">Kies een kapper</option>
+              <option value="Mohamed">Mohamed</option>
+              <option value="Youssef">Youssef</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="date">Datum</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+          <fieldset class="time-fieldset">
+            <legend>Tijdstip</legend>
+            <div class="time-grid" id="time-grid"></div>
+          </fieldset>
+          <input id="time" name="time" type="hidden" required />
+          <label class="consent-row">
+            <input type="checkbox" id="privacy-consent" name="privacyConsent" required />
+            <span>Ik ga akkoord met de <a href="privacy.html" target="_blank" rel="noopener">privacyverklaring</a>.</span>
+          </label>
+          <label class="consent-row">
+            <input type="checkbox" id="terms-consent" name="termsConsent" required />
+            <span>Ik ga akkoord met de <a href="voorwaarden.html" target="_blank" rel="noopener">algemene voorwaarden</a>.</span>
+          </label>
+          <button class="primary-button" type="submit">Afspraak bevestigen</button>
+          <p class="form-message" id="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="section container" id="reviews">
+        <div class="about">
+          <div class="about-copy">
+            <p class="eyebrow">Waarom Crown</p>
+            <h2>Persoonlijke aandacht, jouw stijl.</h2>
+            <p>Bij Crown krijg je persoonlijke aandacht en een look die bij jou past. Kies zelf je kapper, bekijk vooraf de prijzen en reserveer eenvoudig online.</p>
+          </div>
+          <div class="google-review">
+            <p class="eyebrow">Google</p>
+            <h2>Reviews</h2>
+            <p class="review-stars" aria-hidden="true">☆☆☆☆☆</p>
+            <a
+              class="text-link"
+              href="https://search.google.com/local/writereview?placeid=ChIJL-HXXfOZxEcRk0yD8nHduhI"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Schrijf direct een Google-review →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <a class="brand" href="#">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="crown-logo.png" alt="" />
+          </span>
+          <span>Crown <small>Barbershop</small></span>
+        </a>
+        <address class="footer-contact">
+          <span>Lange Zelke 89B</span>
+          <span>4381 EX Vlissingen</span>
+          <a href="tel:+31685768678">+31 6 85 76 86 78</a>
+          <a href="mailto:crownbss1@gmail.com">crownbss1@gmail.com</a>
+        </address>
+        <nav class="legal-links" aria-label="Juridische informatie">
+          <a href="privacy.html">Privacy</a>
+          <a href="voorwaarden.html">Voorwaarden</a>
+        </nav>
+        <p>&copy; 2026 Crown Barbershop</p>
+      </div>
+      <div class="container footer-registration">
+        <span>KvK: 42223125</span>
+        <span>BTW: NL005599000B88</span>
+      </div>
+    </footer>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script defer src="script.js"></script>
+    <!-- Cloudflare Web Analytics -->
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token": "d3c81bc28fdb4aadab047be65f9ae30a"}'
+    ></script>
+    <!-- End Cloudflare Web Analytics -->
+  </body>
+</html>
